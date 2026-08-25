@@ -44,7 +44,7 @@ research, portfolio analysis and wealth-management workflows.
 I've built and led multidisciplinary technology organisations across 
 Asia, Europe and North America, while remaining close to the technology.
 
-My experience spans financial markets, fintech, enterprise AI, analytics,
+My experience spans financial markets, Fintech, enterprise AI, analytics,
 cloud data platforms, engineering leadership and large-scale transformation.
 
 ## 🔧 Current interests
