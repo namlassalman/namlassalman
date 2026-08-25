@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/namlassalman/namsalsalman/blob/main/image_f7e644e0.png" alt="Salman Jaffer - AI, Data, Financial Markets & Technology" width="100%">
+</p>
+
 # Salman Jaffer, CFA
 
 ### AI & Data Leader | Financial Markets | Technology | Agentic AI
@@ -20,10 +24,6 @@ hands-on with the technology while operating at leadership level.
 - **Data & Analytics** — scalable platforms, product analytics and decision intelligence
 - **Financial Markets & Wealth** — applying technology to investment and financial problems
 - **AI Strategy & Transformation** — taking AI from experimentation to measurable business value
-<p align="center">
-  <img src="./assets/banner.png" alt="Salman Jaffer - AI, Data, Financial Markets & Technology" width="100%">
-</p>
-
 
 ## 🚀 What I'm building
 
